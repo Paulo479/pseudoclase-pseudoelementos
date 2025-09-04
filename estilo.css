@@ -1,0 +1,48 @@
+form {
+  display: block;
+  margin: 0 auto 20px auto; /* Centra el formulario horizontalmente */
+  width: 600px;
+  background-color: rgb(248, 243, 243);
+}
+
+/* Esta regla es incorrecta y no hace nada. 
+  La he quitado en el código de abajo.
+*/
+/*
+{
+  margin: 0px;
+  padding: 0px;
+  border: 0px;
+}
+*/
+
+.formulario label,
+div.formulario > input {
+  display: block;
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 4px 5px;
+  width: 80%;
+}
+
+button {
+  display: block;
+  margin: 0% auto;
+  background-color: brown;
+  color: white;
+  border: 1px solid black;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 3s, color 8s, border 8s;
+}
+
+button:hover {
+  background-color: rgb(248, 243, 243);
+  color: brown;
+  border: 1px solid brown;
+  transition: 8s;
+}
